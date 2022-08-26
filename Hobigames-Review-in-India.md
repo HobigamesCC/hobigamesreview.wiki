@@ -1,4 +1,4 @@
-Welcome to the hobigamesreview wiki!
+Welcome to the Hobigames Review wiki!
 
 Hobigames Verdict
 
