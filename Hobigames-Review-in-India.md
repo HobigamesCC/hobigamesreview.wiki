@@ -1,9 +1,13 @@
 Welcome to the hobigamesreview wiki!
 
 Hobigames Verdict
+
 The only casino that offers Rummy and Teen Patti, two of India's favorite PvP games, is [Hobigames](https://winnerguides.com/), which has the appearance of a mobile gaming app. With its attentive and knowledgeable customer service, it makes up for what Hobigames lacks in slot and game diversity. July 31, 2022, by winnerguides
+
 Hobigames is a relative newcomer to the Indian Market, but we have recently seen it advertising on Facebook, Youtube, and Instagram, using influencers to endorse its product.
-Hobigames Review: An Initial Impression
+
+**# Hobigames Review: An Initial Impression**
+
 The mobile app is well-designed and organized, with PvP Indian favorites such as Rummy and Teen Patti. Its only drawback is that it has limited game slots compared to other sites. Their mobile app also has Sports and Live Dealer, although it is not very obvious from their lobby as the whole app is designed like a mobile game where you can collect daily sign-in bonuses.
 
 Bonuses and Promotions
@@ -30,7 +34,7 @@ Deposit and Withdrawal Speed
 
 No fees are attached to deposits, and Hobigames has a 1% deposit bonus on every deposit. The smallest deposit required is ₹51, and you will receive 51.1 chips. The minimum withdrawal amount of ₹100 is the lowest we have seen among all the sites we reviewed. In this respect, [Hobigames](https://hobigames.com/) treats all its customers, whether big or small, with the same level of service we expect from a premium provider.
 
-Hobigames Review: Responsive Gaming
+## Hobigames Review: Responsive Gaming
 
 Hobigames only takes customers over 18 years of age, but it does not have self-exclusion options for customers who want to take a break from gambling.
 
@@ -47,7 +51,7 @@ Brand Games
 
 Hobigames provides casino games from Evolution Gaming, and their Sports provider is BTI.
 
-History and Information about the Hobigames Review Team
+### History and Information about the Hobigames Review Team
 
 [Hobigames](https://hobigames.com/about-us/) was established only in 2022, and we were already impressed by its responsive customer service when we tested out its 24/7 live support. 
  
